@@ -1,0 +1,39 @@
+# Dependensi Proyek
+/node_modules
+/dist
+/build
+
+# Log dan File Sementara
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Pengaturan IDE dan OS
+.vscode/
+.idea/
+.DS_Store
+
+# File Konfigurasi Lokal
+.env
+.env.local
+.env.*.local
+
+# Build artifacts dan temporary files
+dist/
+build/
+
+# Vite specific
+.vite/
+manifest.json
+
+# Output build dari Nuxt (jika ada)
+.nuxt/
+
+# Built-in logs
+*.log
+npm-debug.log*
+
+# Optional:
+# Untuk beberapa kasus, Anda mungkin perlu untuk mengecualikan file tertentu
+# !.vscode/extensions.json

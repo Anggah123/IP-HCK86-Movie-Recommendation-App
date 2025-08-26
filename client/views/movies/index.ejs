@@ -1,0 +1,22 @@
+<% if (movies.length === 0) { %>
+  <div class="alert alert-warning">No movies found!</div>
+<% } else { %>
+  <div class="row">
+    <% movies.forEach(movie => { %>
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm">
+          <img src="<%= movie.posterUrl || 'https://via.placeholder.com/300x450' %>" class="card-img-top" alt="<%= movie.title %>">
+          <div class="card-body">
+            <h5 class="card-title"><%= movie.title %></h5>
+            <p class="card-text text-muted"><%= movie.description %></p>
+            <a href="/movies/<%= movie.id %>" class="btn btn-primary btn-sm">Details</a>
+            <a href="/movies/<%= movie.id %>/edit" class="btn btn-warning btn-sm">Edit</a>
+            <form action="/movies/<%= movie.id %>?_method=DELETE" method="POST" class="d-inline">
+              <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+<% } %>
